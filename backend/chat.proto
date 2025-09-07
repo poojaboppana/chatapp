@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+service ChatService {
+  rpc SendMessage (ChatMessage) returns (ChatReply);
+}
+
+message ChatMessage {
+  string user = 1;
+  string text = 2;
+}
+
+message ChatReply {
+  string reply = 1;
+}
